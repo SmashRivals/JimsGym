@@ -1,0 +1,472 @@
+
+/* Style rules for general elements */
+
+body {
+    background-color: #000;
+    color: #000;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body, header, nav, main, footer, h1, h2, h3, div, img, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.round {
+    border-radius: 8px;
+}
+
+/* Style rules for mobile viewpoint */
+
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+header img {
+    width: 80%;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    display: block;
+    border-top: 1px solid #666;
+    font-size: 1.25em;
+    font-family: 'Francois One', sans-serif;
+    font-weight: bold;
+}
+
+nav li:first-child {
+    border-top: none;
+}
+
+nav li a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 0.5em 1em;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+main {
+    clear: both;
+    background-color: #fff;
+    padding: 2%;
+    font-size: 1.1em;
+    font-family: 'Roboto Slab', serif;
+    min-height: 60vh;
+}
+
+#container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+#article {
+    background-color: #f2f2f2;
+    padding: 5%;
+    margin: 2%;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    font-family: 'Francois One', sans-serif;
+    margin-bottom: 1em;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+footer {
+    background-color: #000;
+    padding: 1em;
+}
+
+footer p {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 0 1em;
+}
+
+footer p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Style rules for creativity page */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #000;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-family: 'Francois One', sans-serif;
+}
+
+.site-logo {
+    width: 50px;
+    margin-right: 10px;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-copy strong {
+    font-size: 1.4em;
+}
+
+.brand-copy small {
+    letter-spacing: 3px;
+}
+
+.primary-nav {
+    display: none;
+    width: 100%;
+}
+
+.primary-nav.open {
+    display: block;
+}
+
+.primary-nav a {
+    display: block;
+    color: #fff;
+    padding: 0.5em;
+    text-align: center;
+}
+
+.primary-nav a:hover {
+    color: #ff7043;
+}
+
+.nav-toggle {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #666;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+.theme-toggle {
+    display: block;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #666;
+    padding: 0.5em 1em;
+    margin: 0.5em auto;
+    cursor: pointer;
+}
+
+.page-banner {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 3em 1em;
+}
+
+.page-banner h1 {
+    font-size: 2.5em;
+}
+
+.page-banner span {
+    color: #ff7043;
+}
+
+.eyebrow {
+    color: #c94b2c;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section {
+    padding: 3%;
+    margin: 2% auto;
+}
+
+.theme-copy {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.theme-current {
+    background-color: #eee;
+    padding: 1em;
+    margin: 1em 0;
+}
+
+.button {
+    background-color: #c94b2c;
+    color: #fff;
+    padding: 0.75em 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.muted-section {
+    background-color: #eee;
+    padding: 3%;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+.step-card {
+    background-color: #fff;
+    padding: 1.5em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.step-card span {
+    font-size: 2em;
+    color: #c94b2c;
+    font-weight: bold;
+}
+
+.image-credits {
+    padding: 2%;
+    font-size: 0.85em;
+}
+
+/* Style rules for membership registration */
+
+#membership-form {
+    background-color: #eee;
+    padding: 5%;
+    margin: 2% auto;
+    max-width: 650px;
+    border-radius: 8px;
+}
+
+#membership-form h2 {
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5em;
+}
+
+.form-group label {
+    display: inline-block;
+    margin: 0.3em;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]) {
+    display: block;
+    width: 95%;
+    padding: 0.7em;
+    margin-top: 0.5em;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.form-group textarea {
+    width: 95%;
+    padding: 0.7em;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    accent-color: #c94b2c;
+}
+
+#membership-form button {
+    background-color: #c94b2c;
+    color: #fff;
+    padding: 0.75em 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.square-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+    margin: 2%;
+}
+
+.square-box {
+    padding: 1.5em;
+    border: 2px solid #555;
+    border-radius: 8px;
+    background-color: #eee;
+}
+
+.square-box legend {
+    font-weight: bold;
+}
+
+.square-grid input[type="button"] {
+    padding: 0.75em 1.5em;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0.5em;
+}
+
+/* Dark mode styles */
+
+body.dark-theme {
+    background-color: #000;
+    color: #fff;
+}
+
+body.dark-theme main {
+    background-color: #181818;
+    color: #fff;
+}
+
+body.dark-theme #article,
+body.dark-theme .theme-current,
+body.dark-theme .muted-section,
+body.dark-theme .step-card,
+body.dark-theme #membership-form,
+body.dark-theme .square-box {
+    background-color: #292929;
+    color: #fff;
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Style rules for desktop viewpoint */
+
+@media screen and (min-width: 768px) {
+
+    header {
+        min-height: 100px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav li {
+        display: inline-block;
+        border-top: none;
+        font-size: 1.55em;
+    }
+
+    nav li a {
+        padding: 0.5em 1em;
+    }
+
+    main {
+        clear: both;
+    }
+
+    #container {
+        max-width: 1200px;
+    }
+
+    #article {
+        max-width: 850px;
+        margin: 3em auto;
+        padding: 3em;
+    }
+
+    .header-inner {
+        flex-wrap: nowrap;
+    }
+
+    .primary-nav {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        width: auto;
+        gap: 1em;
+    }
+
+    .primary-nav a {
+        display: inline-block;
+    }
+
+    .nav-toggle {
+        display: none;
+    }
+
+    .theme-toggle {
+        margin: 0;
+    }
+
+    .page-banner h1 {
+        font-size: 4em;
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .square-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #membership-form {
+        padding: 3em;
+    }
+
+}

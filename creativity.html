@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IRONCLAD FITNESS — strength, performance, and community.">
+    <title>Creativity</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Jim's Gym home">
+          <img src="images/logo.png" alt="Jim's Gym" class="site-logo">
+          <span class="brand-copy"><strong>Jim's</strong><small>gym</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">About Us</a>
+          <a class="nav-link" href="register.html">Membership</a>
+          <a class="nav-link active" href="creativity.html">Creativity</a>
+          <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false"></button><span>Dark mode</span></button>
+        </nav>
+      </div>
+    </header>
+<!-- Shared site navigation keeps the experience consistent across all pages. -->
+<main id="main-content">
+  <section class="page-banner creativity-banner">
+    <p class="eyebrow">THIS SPACE</p><h1>YOUR APPEARANCE. <span>YOUR CHOICES.</span></h1>
+    <p>Switch the site's appearance from Light Mode to Dark Mode or Dark Mode to Light Mode. Your choice will be saved in the browser.</p>
+  </section>
+  <!-- Theme feature explains the interactive control and reports the selected appearance. -->
+  <section class="section theme-feature" id="theme-feature">
+    <div class="theme-copy">
+      <p class="eyebrow">INTERACTIVE FEATURE</p><h2>LIGHT OR <span>DARK?</span></h2>
+      <p>Use the theme button in the navigation bar to switch between a bright, clean layout and our signature dark look. The entire page updates instantly.</p>
+      <p class="theme-current">Current appearance: <strong id="theme-label">Dark</strong></p>
+      <button class="button button-primary" id="theme-demo-button" type="button">Switch appearance</button>
+    </div>
+    </section>
+  <section class="section muted-section">
+    <div class="section-heading"><p class="eyebrow">HOW TO USE IT</p><h2>ONE CLICK. <span>NEW FEEL.</span></h2></div>
+    <div class="steps-grid">
+      <article class="step-card"><span>01</span><h3>Find the toggle</h3><p>Look for the theme button in the top navigation on any page.</p></article>
+      <article class="step-card"><span>02</span><h3>Choose your view</h3><p>Click once to change between light and dark appearances.</p></article>
+      <article class="step-card"><span>03</span><h3>Come back anytime</h3><p>Your selection is remembered in this browser using local storage. If storage is unavailable, the toggle still works for the current page.</p></article>
+    </div>
+  </section>
+  <!-- Image credits list all original visual assets used on this page. -->
+  <section class="image-credits" aria-label="Image credits"><h2>Image Credits</h2><p>Creativity graphic: original artwork created for the IRONCLAD FITNESS school project.</p></section>
+</main>
+    <footer>
+        <p>&copy; Copyright 2026. All Rights Reserved:</p>
+        <p>Jim's Gym</p>
+    </footer>
+</body>
+</html>

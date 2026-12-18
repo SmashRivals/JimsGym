@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--Header/Nav-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="js/script.js" defer></script>
+</head>
+<!--Website name-->
+        <header>
+            <a href="index.html"></a>
+        </header>
+        <!--Nav Bar-->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Registration</a></li>
+                <li><a href="creativity.html">Dark mode toggle</a></li>
+            </ul>
+        </nav>
+
+<!--Membership information/registration-->
+
+<form name="MembershipForm" id="membership-form">
+    <h1>Membership Registration</h1>
+        <div class="form-group">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="fullname" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form-group">
+            <label for="age">Age:</label>
+            <input type="text" id="age" name="age" required>
+        </div>
+        <div class="form-group">
+            <label>Membership Type:</label>
+            <input type="radio" id="basic" name="membership-type" value="basic" required>
+            <label for="basic">Basic, $5.99/month</label>
+            <input type="radio" id="premium" name="membership-type" value="premium">
+            <label for="premium">Premium, $39.99/month</label>
+            <input type="radio" id="student" name="membership-type" value="student">
+            <label for="student">Student, $17.99/month</label>
+            <input type="radio" id="family" name="membership-type" value="family">
+            <label for="family">Family, $25.99/month</label>
+        </div>
+        <div class="form-group">
+            <label for="fitness-goals">What are your fitness goals:</label>
+            <textarea id="fitness-goals" name="fitness-goals" rows="6" cols="40"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="terms-conditions">Accept the Terms and Conditions</label>
+            <input type="checkbox" id="terms-conditions" name="terms-conditions" value="terms-conditions-accepted" required>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+    <section class="square-grid">
+        <h2>Membership Plans</h2>
+        <fieldset class="square-box">
+            <legend>Basic, $5.99/month</legend>
+            <p>You get access to the main room and cafeteria. Cancel at any time.</p>
+        </fieldset>
+        <fieldset class="square-box">
+            <legend>Premium, $39.99/month</legend>
+            <p>You get more liberty with services like massages and a sauna. Cancel at any time.</p>
+        </fieldset>
+        <fieldset class="square-box">
+            <legend>Student, $17.99/month</legend>
+            <p>. Cancel at any time.</p>
+        </fieldset>
+        <fieldset class="square-box">
+            <legend>Family, $25.99/month</legend>
+            <p>Content for the third square goes here. Cancel at any time.</p>
+        </fieldset>
+        <input type="button" value="Submit Order" onClick="doSubmit()">
+        <input type="button" value="Clear Entries" onClick="doClear()">
+    </section>
+    <!--Footer-->
+    <footer>
+        <p>&copy; Copyright 2026. All Rights Reserved:</p>
+        <p>Jim's Gym</p>
+    </footer>
+</body>
+</html>
